@@ -9,6 +9,7 @@ port's `Makefile`. The files here, attached to the
 
 | Release | File | Bytes | SHA256 |
 |---|---|---|---|
+| `dart-3.14.2` | `dart-sdk-3.14.2-extras.tar.xz` | 62046856 | `409f8f57a7992517c981cede13f11fba5bd0b6e210fb837261d69e953c878883` |
 | `dart-3.14.1` | `dart-sdk-3.14.1-extras.tar.xz` | 62060320 | `8e4c09a008cd895eae31240d23afda26576342e8fbb5ca91c52cd1cdb111e3bc` |
 | `flutter-3.50.1` | `flutter-3.50.1-extras.tar.xz` | 165386960 | `1e8defbc6b5d920a0923549dae1a62357be66ad45685b89013c9dab54b74010a` |
 
@@ -19,14 +20,14 @@ here.
 
 ## Contents
 
-### `dart-sdk-3.14.1-extras.tar.xz`
+### `dart-sdk-<version>-extras.tar.xz`
 
 - `icu` and `zlib`, from `chromium.googlesource.com`.
 - The DevTools web application, the package
   `dart/third_party/flutter/devtools` of Chrome's package service.
 - `.dart_tool/package_config.json`, generated from the sources.
 - `dill/`: two kernel files (`bootstrap_compile_platform.dill` and
-  `bootstrap_gen_kernel.dill`) compiled from the Dart SDK 3.14.1 sources and the
+  `bootstrap_gen_kernel.dill`) compiled from the Dart SDK sources of the same version and the
   packages they depend on, so that the port builds without a Dart SDK.
 
 ### `flutter-3.50.1-extras.tar.xz`
